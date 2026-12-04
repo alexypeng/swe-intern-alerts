@@ -9491,6 +9491,22 @@
    "title": "software engineering intern",
    "location": "san francisco california united states",
    "first_seen": "2026-12-04T07:20:24Z"
+  },
+  {
+   "company": "amazon",
+   "job_id": "cd9782c0-19ba-4429-baa8-85a47ec46223",
+   "url": "https://amazon.jobs/en/jobs/10621263",
+   "title": "software engineer intern",
+   "location": "sf",
+   "first_seen": "2026-12-04T23:40:23Z"
+  },
+  {
+   "company": "tesla",
+   "job_id": "e48f9440-9bcc-4b3a-8972-a54fc764bbc1",
+   "url": "https://tesla.com/careers/search/job/292179",
+   "title": "service engineer intern product support engineer service engineering",
+   "location": "palo alto ca",
+   "first_seen": "2026-12-04T23:40:23Z"
   }
  ]
 }
