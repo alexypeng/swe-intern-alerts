@@ -10035,6 +10035,30 @@
    "title": "analytics data product intern",
    "location": "san mateo ca",
    "first_seen": "2026-12-18T02:40:35Z"
+  },
+  {
+   "company": "tesla",
+   "job_id": "f0fecf84-d1b5-486a-98d3-f14ec0c10b3d",
+   "url": "https://tesla.com/careers/search/job/292512",
+   "title": "mobile applications intern automated diagnostics",
+   "location": "palo alto ca",
+   "first_seen": "2026-12-18T03:20:22Z"
+  },
+  {
+   "company": "tesla",
+   "job_id": "6ed3c38b-bd29-4731-a694-c33a7d299610",
+   "url": "https://tesla.com/careers/search/job/293227",
+   "title": "software engineer intern cell data engineering",
+   "location": "palo alto ca",
+   "first_seen": "2026-12-18T03:20:22Z"
+  },
+  {
+   "company": "tesla",
+   "job_id": "bd56bba8-0e52-4875-842d-95672f25f4b6",
+   "url": "https://tesla.com/careers/search/job/293401",
+   "title": "software engineer intern module infrastructure terafab",
+   "location": "austin tx",
+   "first_seen": "2026-12-18T03:20:22Z"
   }
  ]
 }
